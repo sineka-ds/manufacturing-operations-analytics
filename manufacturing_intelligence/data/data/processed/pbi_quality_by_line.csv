@@ -1,0 +1,6 @@
+production_line,avg_quality_rate,total_output,total_good_units,total_rejected,rejection_rate_pct
+Line_A,0.9475,1508729,1430667,78062,5.17
+Line_B,0.918,1249822,1148122,101700,8.14
+Line_C,0.9376,1377946,1292928,85018,6.17
+Line_D,0.8984,1106974,995085,111889,10.11
+Line_E,0.9569,1578099,1511457,66642,4.22

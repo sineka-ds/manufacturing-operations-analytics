@@ -1,0 +1,11 @@
+downtime_reason,occurrence_count,total_downtime_min,avg_downtime_min,cumulative_pct,pct_of_total
+Quality Inspection,1158,102100.2,88.17,10.59,10.59
+Electrical Fault,1106,98526.5,89.08,20.82,10.22
+Power Outage,1104,97603.6,88.41,30.94,10.13
+Tool Changeover,1107,97406.7,87.99,41.05,10.11
+Sensor Error,1118,97290.5,87.02,51.14,10.09
+Planned Maintenance,1104,97249.7,88.09,61.24,10.09
+Line Changeover,1081,95748.6,88.57,71.17,9.93
+Mechanical Failure,1076,93524.5,86.92,80.87,9.7
+Operator Absence,1069,92814.8,86.82,90.5,9.63
+Material Shortage,1029,91522.7,88.94,100.0,9.5
