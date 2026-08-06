@@ -1,7 +1,0 @@
-defect_type,occurrence_count,total_defects,pct_of_total
-Material Crack,3053,74371,17.1
-Assembly Defect,3072,74015,17.02
-Weld Defect,3030,72333,16.63
-Dimensional Error,3006,71913,16.54
-Paint Defect,2953,71258,16.39
-Surface Scratch,2974,70938,16.31

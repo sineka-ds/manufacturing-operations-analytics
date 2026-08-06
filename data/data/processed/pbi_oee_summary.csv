@@ -1,6 +1,0 @@
-production_line,avg_oee,avg_availability,avg_performance,avg_quality,total_output,total_good_units,total_rejected,total_downtime_min,rejection_rate_pct,oee_vs_world_class,oee_label
-Line_A,0.6811,0.8605,0.8328,0.9475,1508729,1430667,78062,147100.9,5.17,-0.1689,Average
-Line_B,0.5473,0.7838,0.7581,0.918,1249822,1148122,101700,228534.7,8.14,-0.3027,Below Average
-Line_C,0.6149,0.8222,0.795,0.9376,1377946,1292928,85018,186257.1,6.17,-0.2351,Average
-Line_D,0.4736,0.7382,0.7119,0.8984,1106974,995085,111889,275170.8,10.11,-0.3764,Below Average
-Line_E,0.7193,0.8795,0.8518,0.9569,1578099,1511457,66642,126796.5,4.22,-0.1307,Average

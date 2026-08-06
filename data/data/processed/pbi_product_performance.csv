@@ -1,6 +1,0 @@
-product,avg_oee,avg_quality_rate,total_output,total_good_units,total_rejected,rejection_rate_pct
-Product_Z1,0.6109,0.932,1425941,1333744,92197,6.47
-Product_X2,0.6086,0.9321,1288550,1205313,83237,6.46
-Product_Y1,0.6068,0.9318,1410962,1319480,91482,6.48
-Product_X1,0.6057,0.9314,1323559,1237134,86425,6.53
-Product_Y2,0.6042,0.931,1372558,1282588,89970,6.55
